@@ -1,0 +1,6 @@
+rahul, 85
+priya, 74
+roshan, 67
+sneha, 56
+testuser, 34
+rhushi, 87
